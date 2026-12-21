@@ -7,7 +7,7 @@ from search import search_product
 from show import display_products
 from update import update_price
 
-# MAIN FUNCTION: Menu-driven program
+# MAIN FUNCTION: Menu-driven program new commit
 def main():
     while True:
         print("\n" + "=" * 35)
